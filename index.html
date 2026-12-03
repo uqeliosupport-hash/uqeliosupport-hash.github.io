@@ -27,6 +27,12 @@
     }
     h1 { margin: 0 0 8px; font-size: 2.2rem; }
     p { color: #bfe5f7; margin: 0 0 26px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
     a.btn {
       display: inline-block;
       background: #f5820f;
@@ -36,6 +42,10 @@
       padding: 13px 26px;
       border-radius: 999px;
     }
+    a.btn-secondary {
+      background: #175c82;
+      border: 1px solid rgba(140, 224, 255, 0.35);
+    }
     a.btn:hover { opacity: 0.92; }
   </style>
 </head>
@@ -43,7 +53,10 @@
   <div class="card">
     <h1>Bubble Escape</h1>
     <p>Guide your tiny bubble from the sunlit ocean floor through 5 vibrant underwater worlds to freedom! Developed by Uqelio.</p>
-    <a class="btn" href="privacy-policy.html">Privacy Policy</a>
+    <div class="actions">
+      <a class="btn" href="privacy-policy.html">Privacy Policy</a>
+      <a class="btn btn-secondary" href="terms.html">Terms of Service</a>
+    </div>
   </div>
 </body>
 </html>
